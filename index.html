@@ -1,120 +1,94 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Balaji Digala - Software Engineer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b111e">
+<meta name="description" content="Balaji Digala — Senior Software Engineer in Hyderabad. Backend, full-stack and AWS cloud engineering, scalable distributed systems and AI-enabled development.">
+<meta property="og:title" content="Balaji Digala | Senior Software Engineer">
+<meta property="og:description" content="Engineering reliable applications, cloud-native systems and intelligent workflows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bdigala-27.github.io/index">
+<title>Balaji Digala — Senior Software Engineer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='18' fill='%230e1828'/%3E%3Ctext x='40' y='52' font-family='Arial' font-weight='bold' font-size='35' text-anchor='middle' fill='%238cebd3'%3EBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#0b111e;--surface:#121c2d;--surface2:#172439;--ink:#f3f6fb;--muted:#a6b6cc;--line:#293951;--accent:#8cebd3;--accent2:#9cb8ff;--glass:rgba(11,17,30,.83);--shadow:rgba(0,0,0,.25);--radius:24px}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f7fb;--surface:#fff;--surface2:#e9eff8;--ink:#13223a;--muted:#4e617a;--line:#cdd9e7;--accent:#076a57;--accent2:#335db1;--glass:rgba(244,247,251,.88);--shadow:rgba(30,53,91,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:4px}::selection{background:var(--accent);color:var(--bg)}.wrap{max-width:1200px;margin:auto;padding:0 32px}.progress{position:fixed;inset:0 auto auto 0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:100}.skip{position:absolute;top:-100px;left:16px;padding:10px;background:var(--surface);z-index:200}.skip:focus{top:10px}.header{position:sticky;top:0;z-index:50;padding:14px 0;background:var(--glass);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:-.04em;display:flex;align-items:center;gap:10px;white-space:nowrap}.monogram{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;font-size:14px;background:var(--surface2);color:var(--accent);border:1px solid var(--line)}.navlinks{display:flex;gap:24px;align-items:center;font-size:13px;color:var(--muted);font-weight:650}.navlinks a{padding:8px 0;position:relative}.navlinks a[aria-current=true],.navlinks a:hover{color:var(--accent)}.navlinks a[aria-current=true]:after{content:"";height:2px;background:var(--accent);position:absolute;bottom:2px;left:0;right:0;border-radius:3px}.controls{display:flex;gap:8px}.icon-btn{display:grid;place-items:center;background:var(--surface);color:var(--ink);border:1px solid var(--line);width:42px;height:42px;border-radius:14px}.icon-btn:hover{border-color:var(--accent)}.menu{display:none}.hero{min-height:clamp(620px,82vh,860px);display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:32px;position:relative;padding:88px 0 70px}.hero:before{content:"";position:absolute;z-index:-1;inset:-70px -20vw 0;background:radial-gradient(ellipse at 77% 32%,rgba(94,162,221,.14),transparent 42%),radial-gradient(ellipse at 22% 80%,rgba(76,213,170,.08),transparent 40%);pointer-events:none}.kicker,.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:800}.kicker{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);padding:9px 14px;border-radius:100px;background:var(--surface)}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}.hero h1{font-size:clamp(3.1rem,7vw,6.7rem);line-height:.99;letter-spacing:-.075em;margin:24px 0 20px;font-weight:780}.hero h1 span{display:block;color:var(--accent)}.hero h2{font-size:clamp(1.1rem,2.4vw,1.55rem);font-weight:600;letter-spacing:-.022em;margin:0 0 17px}.lead{color:var(--muted);max-width:585px;font-size:1.03rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:100px;padding:13px 21px;font-size:14px;font-weight:750;border:1px solid var(--line);transition:transform .22s,background .22s,border-color .22s}.btn:hover{transform:translateY(-3px);border-color:var(--accent)}.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.secondary{background:var(--surface)}.hero-meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px;color:var(--muted);font-size:13px}.hero-meta strong{color:var(--ink);font-weight:650}
+.visual{position:relative;min-width:0;border:1px solid var(--line);background:linear-gradient(140deg,var(--surface),var(--bg));border-radius:32px;padding:20px;box-shadow:0 22px 72px var(--shadow);overflow:hidden}.visual-top{display:flex;align-items:center;justify-content:space-between;font-size:11px;letter-spacing:.13em;color:var(--muted);text-transform:uppercase}.visual-top span:first-child{color:var(--accent)}.orbit{width:100%;display:block;overflow:visible;--orbit-line:var(--line)}.orbit .ring{fill:none;stroke:var(--line);stroke-dasharray:5 9}.orbit .connection{fill:none;stroke:var(--accent2);stroke-width:1.3;opacity:.55;stroke-dasharray:4 9;animation:flow 6s linear infinite}.orbit .node{fill:var(--surface2);stroke:var(--line)}.orbit text{fill:var(--ink);font:600 12px ui-sans-serif,system-ui,sans-serif;text-anchor:middle}.orbit .center{fill:var(--surface);stroke:var(--accent);stroke-width:2}.orbit .centerLabel{fill:var(--accent);font-size:17px;font-weight:800}.orbit .micro{fill:var(--muted);font-size:9px;letter-spacing:1px}.orbit .pulse{fill:var(--accent);filter:drop-shadow(0 0 7px var(--accent));animation:blink 2.5s ease-in-out infinite}.visual-bottom{display:flex;justify-content:space-between;gap:8px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;font-size:11px}.visual-bottom b{color:var(--accent)}@keyframes flow{to{stroke-dashoffset:-52}}@keyframes blink{50%{opacity:.35}}
+.section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.06;letter-spacing:-.055em;margin:8px 0 0}.section-head p{max-width:350px;color:var(--muted);margin:0;font-size:.94rem}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{grid-column:span 6;min-width:0;padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-3px);border-color:var(--accent2);box-shadow:0 12px 32px var(--shadow)}.card h3{margin:8px 0 10px;font-size:1.3rem;letter-spacing:-.035em}.card p,.card li{color:var(--muted);font-size:.96rem}.card p{margin:0 0 12px}.card p:last-child{margin-bottom:0}.wide{grid-column:span 8}.small{grid-column:span 4}.full{grid-column:1/-1}.stat{font-size:clamp(2.5rem,5.5vw,4.2rem);font-weight:800;letter-spacing:-.075em;color:var(--accent);line-height:1.05;margin:10px 0}.chipline{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.chip{font-size:12px;color:var(--muted);padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg)}.card-icon{font-family:ui-monospace,monospace;color:var(--accent);background:var(--surface2);border:1px solid var(--line);width:44px;height:44px;display:grid;place-items:center;border-radius:12px;font-weight:800}.timeline{display:grid;gap:18px}.job{display:grid;grid-template-columns:230px 1fr;gap:30px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:28px}.job h3{margin:0;font-size:1.45rem;letter-spacing:-.035em}.job h4{margin:0 0 8px;font-size:1.1rem}.job p{margin:4px 0;color:var(--muted);font-size:.9rem}.job .date{color:var(--accent);font-family:ui-monospace,monospace;font-size:12px;margin:10px 0}.job ul{padding-left:19px;margin:10px 0 0;color:var(--muted)}.job li{margin:7px 0}.job li::marker{color:var(--accent)}.case{display:flex;flex-direction:column;gap:12px}.case .number{font-family:ui-monospace,monospace;color:var(--accent);font-size:12px}.case h3{margin:0}.diagram{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:12px;background:var(--bg);border-radius:12px;border:1px solid var(--line);font:11px ui-monospace,monospace;color:var(--accent2)}.diagram b{font-weight:600;color:var(--ink)}.case .chipline{margin-top:auto}.case a{color:var(--accent);font-weight:700;font-size:14px}.badge-card{display:flex;gap:18px;align-items:flex-start}.badge{display:grid;place-items:center;flex:0 0 62px;height:62px;border-radius:18px;font:800 13px ui-monospace,monospace;color:var(--accent);border:1px solid var(--line);background:var(--surface2)}.badge-card h3{margin-top:0}.contact{background:linear-gradient(130deg,var(--surface2),var(--surface));padding:clamp(24px,5vw,60px);border:1px solid var(--line);border-radius:32px;position:relative;overflow:hidden}.contact h2{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.02;letter-spacing:-.065em;margin:14px 0}.contact p{color:var(--muted);max-width:570px}.contact a{overflow-wrap:anywhere}.footer{padding:28px 0 44px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px}.footer a{color:var(--accent)}.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .68s ease,transform .68s cubic-bezier(.2,.75,.22,1)}.js .reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.wrap{padding:0 22px}.hero{min-height:auto;grid-template-columns:1fr;gap:28px;padding:66px 0 55px}.visual{max-width:530px;width:100%;margin:0 auto}.navlinks{gap:15px}.navlinks a{font-size:12px}.brand .brand-name{display:none}.section{padding:64px 0}.section-head{display:block}.section-head p{margin-top:12px}.wide,.small{grid-column:span 6}.wide{grid-column:1/-1}.job{grid-template-columns:180px 1fr;gap:22px}}
+@media(max-width:620px){html{scroll-padding-top:90px}.wrap{padding:0 18px}.header{padding:9px 0}.brand .brand-name{display:inline}.menu{display:grid}.navlinks{display:none;position:absolute;left:12px;right:12px;top:64px;padding:12px 18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 25px var(--shadow);flex-direction:column;align-items:stretch;gap:4px}.navlinks.open{display:flex}.navlinks a{font-size:15px;padding:10px}.hero{padding:50px 0 46px}.hero h1{font-size:clamp(3rem,13vw,4.6rem)}.hero-meta{gap:10px 18px}.visual{padding:14px;border-radius:24px}.section{padding:50px 0}.card,.small,.wide{grid-column:1/-1;padding:21px}.job{display:block;padding:22px}.job>div+div{margin-top:18px}.section-head h2{font-size:2.25rem}.actions .btn{min-height:46px}.visual-top,.visual-bottom{font-size:9px}.grid{gap:12px}.contact{border-radius:24px}.footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}.card:hover,.btn:hover{transform:none}}
+@media(max-width:620px){html:not(.interactive) .navlinks{display:flex;position:static;box-shadow:none;flex-direction:row;flex-wrap:wrap;border:0;padding:0;background:transparent}html:not(.interactive) .nav{flex-wrap:wrap}html:not(.interactive) .controls{display:none}}
+</style>
 </head>
 <body>
-    <div class="background-aws"></div>
-
-    <!-- Sidebar Navigation -->
-    <nav class="sidebar">
-        <div class="sidebar-header">
-            <h2>Balaji Digala</h2>
-            <p>Software Engineer</p>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
-            <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
-            <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
-            <li><a href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
-            <li><a href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
-            <li><a href="#certifications"><i class="fas fa-certificate"></i> Certifications</a></li>
-        </ul>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="content">
-        <section id="home">
-            <div class="hero">
-                <h1>Welcome, I'm Balaji Digala</h1>
-                <p class="subtitle">Full-Stack Developer | AWS Cloud Solution Architect | DevOps</p>
-                <div class="social-links">
-                    <a href="tel:+917780308088"><i class="fas fa-phone"></i></a>
-                    <a href="mailto:bdigala8@gmail.com"><i class="fas fa-envelope"></i></a>
-                    <a href="https://linkedin.com/in/bdigala27/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://bdigala-27.github.io/index" target="_blank"><i class="fas fa-globe"></i></a>
-                </div>
-            </div>
-        </section>
-        <section id="about">
-            <h2>Professional Summary</h2>
-            <p>As an accomplished Senior Software Engineer with over two years of specialized experience in cloud-native development, backend engineering, and DevOps practices, I excel in architecting robust AWS-based solutions. Leveraging Python, SQL, and Node.js, I deliver scalable systems recognized for their reliability, security, and innovation. My expertise in API design, infrastructure automation, and performance optimization allows me to thrive in Agile environments, driving high-impact software deployments.</p>
-        </section>
-        <section id="skills">
-            <h2>Core Competencies</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Cloud Architecture</h3>
-                    <p>Proficient in AWS (ECS, EC2, IAM, S3, Lambda, DynamoDB, RDS, CloudFront, CloudWatch, DataSync, Route53), Serverless Frameworks, and Infrastructure as Code (Terraform, CloudFormation).</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Programming Expertise</h3>
-                    <p>Advanced skills in Python, SQL (Complex Query Optimization), Node.js, YAML, and Shell Scripting.</p>
-                </div>
-                <div class="skill-card">
-                    <h3>DevOps Mastery</h3>
-                    <p>Experienced with Docker, Kubernetes (EKS), Git, CI/CD Pipelines (Jenkins, GitHub Actions), and Monitoring (CloudWatch, Prometheus).</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Data Management</h3>
-                    <p>Expertise in DynamoDB (NoSQL Design), MS SQL (Performance Tuning), GraphQL, and RESTful APIs.</p>
-                </div>
-            </div>
-        </section>
-        <section id="experience">
-            <h2>Professional Experience</h2>
-            <div class="timeline">
-                <div class="job">
-                    <h3>Senior Software Engineer - Infor</h3>
-                    <p class="details">Hyderabad, India | July 2022 – Present</p>
-                    <ul>
-                        <li>Designed and implemented enterprise-grade AWS cloud infrastructure, managing ECS clusters and EC2 fleets to support mission-critical applications with 99.9% uptime.</li>
-                        <li>Authored sophisticated Python automation scripts, reducing deployment times by 40% and enhancing operational efficiency across development lifecycles.</li>
-                        <li>Spearheaded the transition of legacy services to AWS Fargate, achieving a 30% improvement in scalability and slashing infrastructure management overhead.</li>
-                        <li>Optimized global content delivery through CloudFront and Lambda@Edge, cutting latency by 25% and elevating user experience for a worldwide audience.</li>
-                        <li>Fortified application security by implementing SAML authentication and AWS WAF, mitigating 100% of identified web vulnerabilities.</li>
-                    </ul>
-                </div>
-                <div class="job">
-                    <h3>Lead Developer - Shopify Connector Project</h3>
-                    <p class="details">Hyderabad, India | April 2023 – December 2023</p>
-                    <ul>
-                        <li>Architected a serverless integration platform connecting Infor tenants with Shopify, enabling real-time data synchronization for 500+ enterprise clients.</li>
-                        <li>Leveraged DynamoDB Streams and webhooks to achieve sub-second data updates, ensuring seamless operational continuity.</li>
-                        <li>Deployed a cost-efficient, auto-scaling solution using AWS Lambda and S3, reducing operational costs by 20% while maintaining high availability.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-        <section id="education">
-            <h2>Education</h2>
-            <div class="education-item">
-                <p>Bachelor of Technology in Electrical and Electronics Engineering</p>
-                <p>Sri Venkateswara University, Tirupati | 2018 – 2022 | CGPA: 8.12/10</p>
-            </div>
-        </section>
-        <section id="certifications">
-            <h2>Certifications & Professional Development</h2>
-            <ul class="cert-list">
-                <li>AWS Certified Solutions Architect – Associate (Valid: 2024 – 2027)</li>
-                <li>Data Structures, Algorithms, and System Design – HeyCoach Institute</li>
-                <li>Advanced MS SQL Server Development – Udemy</li>
-            </ul>
-        </section>
-    </main>
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="contact-info">
-            <p><i class="fas fa-phone"></i> Phone: <a href="tel:+917780308088">+91 7780308088</a></p>
-            <p><i class="fas fa-envelope"></i> Email: <a href="mailto:bdigala8@gmail.com">bdigala8@gmail.com</a></p>
-            <p><i class="fab fa-linkedin"></i> LinkedIn: <a href="https://linkedin.com/in/bdigala27/" target="_blank">bdigala27</a></p>
-        </div>
-        <p class="copyright">&copy; 2025 Balaji Digala. All rights reserved.</p>
-    </footer>
+<a class="skip" href="#home">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="header"><nav class="nav wrap" aria-label="Main navigation">
+<a href="#home" class="brand"><span class="monogram" aria-hidden="true">BD</span><span class="brand-name">Balaji Digala</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#skills">Skills</a><a href="#certifications">Credentials</a><a href="#contact">Contact</a></div>
+<div class="controls"><button class="icon-btn" id="theme" aria-label="Switch to light theme" title="Switch theme">☀</button><button class="icon-btn menu" id="menu" aria-controls="navlinks" aria-expanded="false" aria-label="Open navigation">☰</button></div>
+</nav></header>
+<main class="wrap" id="main">
+<section class="hero" id="home">
+<div><div class="kicker"><span class="dot"></span> Hyderabad, India · Software engineering</div>
+<h1>Balaji <span>Digala.</span></h1>
+<h2>Senior Software Engineer · Backend, Full Stack &amp; AWS</h2>
+<p class="lead">I build reliable cloud-native applications, scalable backend services and thoughtful web experiences. From distributed data workflows to event-driven integrations, I care about systems that are secure, maintainable and built to evolve.</p>
+<div class="actions"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="btn secondary" href="https://www.linkedin.com/in/bdigala27/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/bdigala-27" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+<div class="hero-meta"><span><strong>4.5+ years</strong> of engineering</span><span><strong>AWS Certified</strong> Solutions Architect</span></div></div>
+<div class="visual"><div class="visual-top"><span>◆ ENGINEERING SYSTEMS</span><span>SYSTEM MAP</span></div>
+<svg class="orbit" viewBox="0 0 440 360" role="img" aria-labelledby="diagram-title"><title id="diagram-title">Illustrative engineering disciplines connected through AWS cloud architecture</title><ellipse class="ring" cx="220" cy="180" rx="183" ry="142"/><ellipse class="ring" cx="220" cy="180" rx="133" ry="104"/><path class="connection" d="M220 180 L220 50 M220 180 L365 180 M220 180 L220 310 M220 180 L75 180"/><circle class="pulse" cx="220" cy="105" r="4"/><circle class="pulse" cx="290" cy="180" r="4"/><circle class="pulse" cx="220" cy="255" r="4"/><circle class="pulse" cx="150" cy="180" r="4"/><rect class="node" x="158" y="25" width="124" height="50" rx="13"/><text x="220" y="46">Backend APIs</text><text class="micro" x="220" y="61">PYTHON · NODE</text><rect class="node" x="302" y="155" width="126" height="50" rx="13"/><text x="365" y="176">Web apps</text><text class="micro" x="365" y="191">ANGULAR · TS</text><rect class="node" x="158" y="284" width="124" height="50" rx="13"/><text x="220" y="305">Data systems</text><text class="micro" x="220" y="320">REDSHIFT · SQL</text><rect class="node" x="12" y="155" width="126" height="50" rx="13"/><text x="75" y="176">AI workflows</text><text class="micro" x="75" y="191">RAG · AGENTS</text><circle class="center" cx="220" cy="180" r="69"/><text class="centerLabel" x="220" y="179">AWS CLOUD</text><text class="micro" x="220" y="197">SERVERLESS</text></svg>
+<div class="visual-bottom"><span><b>●</b> Systems thinking</span><span>Design • Build • Operate</span></div></div>
+</section>
+<section id="about" class="section"><div class="section-head"><div><span class="eyebrow">01 — About</span><h2>Engineering with impact.</h2></div><p>Complex problems, practical solutions, measurable outcomes.</p></div>
+<div class="grid"><article class="card wide reveal"><span class="eyebrow">My approach</span><h3>From architecture to production.</h3><p>I’m a Senior Software Engineer at EY, building enterprise applications across the frontend, backend and AWS cloud. Previously at Infor, I worked on global content delivery, infrastructure modernization and real-time integrations.</p><p>My focus is on thoughtful system design, scalable APIs, dependable automation, security and operational clarity. I also explore retrieval-augmented generation and agent-assisted engineering.</p><div class="chipline"><span class="chip">System design</span><span class="chip">Distributed systems</span><span class="chip">Production engineering</span></div></article>
+<article class="card small reveal"><span class="eyebrow">Scale</span><div class="stat">4.5+</div><h3>Years of experience</h3><p>Enterprise software, backend services and cloud-native engineering.</p></article>
+<article class="card small reveal"><span class="eyebrow">Daily processing</span><div class="stat">~1.5M</div><p>Records processed in a daily enterprise data workflow.</p></article>
+<article class="card small reveal"><span class="eyebrow">Content delivery</span><div class="stat">2M+</div><p>Monthly requests supported by a global documentation platform.</p></article>
+<article class="card small reveal"><span class="eyebrow">Cloud modernization</span><div class="stat">40%</div><p>Reduction in infrastructure operational overhead through a Fargate migration.</p></article></div></section>
+<section id="experience" class="section"><div class="section-head"><div><span class="eyebrow">02 — Experience</span><h2>Career journey.</h2></div><p>Building and improving enterprise products at scale.</p></div>
+<div class="timeline"><article class="job reveal"><div><span class="eyebrow">Current role</span><h3>EY</h3><p>Hyderabad, India</p><p class="date">MAY 2025 — PRESENT</p></div><div><h4>Senior Software Engineer</h4><ul><li>Develop and maintain enterprise web applications and large-scale data-processing workflows.</li><li>Build Angular and TypeScript interfaces, integrate backend APIs, and implement business rules across teams.</li><li>Orchestrate daily data processing with AWS Step Functions, Lambda, Redshift, Athena and S3, with IAM controls and production monitoring.</li><li>Contribute to vulnerability remediation, automated dependency upgrades and agent-assisted development workflows.</li></ul><div class="chipline"><span class="chip">Angular</span><span class="chip">Python</span><span class="chip">AWS</span><span class="chip">Redshift</span><span class="chip">Step Functions</span></div></div></article>
+<article class="job reveal"><div><span class="eyebrow">Previous role</span><h3>Infor</h3><p>Hyderabad, India</p><p class="date">APR 2022 — MAY 2025</p></div><div><h4>Software Engineer</h4><ul><li>Led a zero-downtime migration of container workloads from EC2 to AWS Fargate.</li><li>Optimized global documentation delivery using CloudFront and Node.js Lambda@Edge, reducing origin latency by over 40%.</li><li>Built a secure archive portal with SAML 2.0 SSO and granular AWS IAM access controls.</li><li>Developed event-driven Shopify integrations using DynamoDB Streams, webhooks and Lambda; supported production deployments and observability.</li></ul><div class="chipline"><span class="chip">Node.js</span><span class="chip">AWS Fargate</span><span class="chip">CloudFront</span><span class="chip">DynamoDB</span><span class="chip">CI/CD</span></div></div></article></div></section>
+<section id="work" class="section"><div class="section-head"><div><span class="eyebrow">03 — Selected work</span><h2>Systems I've built.</h2></div><p>A selection of professional engineering work and personal exploration. Diagrams are illustrative, not internal system disclosures.</p></div>
+<div class="grid">
+<article class="card case reveal"><span class="number">01 / ENTERPRISE DATA</span><h3>High-volume reconciliation</h3><p>Maintaining a daily cloud-native workflow for business calculations and data comparison, processing approximately 1.5 million records.</p><div class="diagram"><b>Orchestration</b> → <b>Data processing</b> → <b>Reconciliation</b></div><div class="chipline"><span class="chip">Step Functions</span><span class="chip">Redshift</span><span class="chip">Athena</span></div></article>
+<article class="card case reveal"><span class="number">02 / FULL STACK</span><h3>Enterprise serverless web app</h3><p>Angular-based user workflows backed by cross-team API integrations and serverless cloud hosting.</p><div class="diagram"><b>Angular UI</b> → <b>APIs</b> → <b>Business workflows</b></div><div class="chipline"><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">S3</span><span class="chip">CloudFront</span></div></article>
+<article class="card case reveal"><span class="number">03 / CLOUD MODERNIZATION</span><h3>Global documentation platform</h3><p>Container modernization, edge caching and secure access for a high-traffic enterprise documentation portal.</p><div class="diagram"><b>Edge delivery</b> → <b>Secure services</b> → <b>Cloud workloads</b></div><div class="chipline"><span class="chip">Fargate</span><span class="chip">CloudFront</span><span class="chip">Lambda@Edge</span></div></article>
+<article class="card case reveal"><span class="number">04 / EVENT-DRIVEN SYSTEMS</span><h3>Shopify integration connector</h3><p>Bidirectional, event-driven synchronization between enterprise tenant systems and e-commerce events.</p><div class="diagram"><b>Webhooks</b> → <b>Event processing</b> → <b>Synchronization</b></div><div class="chipline"><span class="chip">Lambda</span><span class="chip">DynamoDB Streams</span><span class="chip">Webhooks</span></div></article>
+<article class="card case full reveal"><span class="number">05 / PERSONAL PROJECT · AI ENGINEERING</span><h3>Retrieval-augmented generation (RAG)</h3><p>Built a modular prototype with decoupled ingestion, indexing and query layers, retrieval tuning and answerability gating to improve grounded responses.</p><div class="diagram"><b>Documents</b> → <b>Embeddings &amp; index</b> → <b>Retrieval</b> → <b>Grounded answer</b></div><div class="chipline"><span class="chip">Python</span><span class="chip">LlamaIndex</span><span class="chip">ChromaDB</span><span class="chip">Sentence transformers</span></div></article>
+</div></section>
+<section id="skills" class="section"><div class="section-head"><div><span class="eyebrow">04 — Technical toolkit</span><h2>What I work with.</h2></div><p>Tools chosen around reliability, performance and maintainability.</p></div>
+<div class="grid">
+<article class="card small reveal"><span class="card-icon">{ }</span><h3>Backend &amp; APIs</h3><div class="chipline"><span class="chip">Python</span><span class="chip">Node.js</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">REST</span><span class="chip">GraphQL</span><span class="chip">SQL</span></div></article>
+<article class="card small reveal"><span class="card-icon">&lt;/&gt;</span><h3>Frontend</h3><div class="chipline"><span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Responsive UI</span></div></article>
+<article class="card small reveal"><span class="card-icon">☁</span><h3>AWS cloud</h3><div class="chipline"><span class="chip">Lambda</span><span class="chip">ECS / Fargate</span><span class="chip">S3</span><span class="chip">Step Functions</span><span class="chip">CloudFront</span><span class="chip">Route 53</span><span class="chip">IAM</span><span class="chip">WAF</span></div></article>
+<article class="card small reveal"><span class="card-icon">DB</span><h3>Data &amp; architecture</h3><div class="chipline"><span class="chip">Redshift</span><span class="chip">Athena</span><span class="chip">DynamoDB</span><span class="chip">RDS</span><span class="chip">Event-driven</span><span class="chip">Batch processing</span><span class="chip">Microservices</span></div></article>
+<article class="card small reveal"><span class="card-icon">↗</span><h3>DevOps &amp; security</h3><div class="chipline"><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">Git</span><span class="chip">Terraform</span><span class="chip">CloudFormation</span><span class="chip">CloudWatch</span><span class="chip">Kubernetes</span><span class="chip">SAML SSO</span></div></article>
+<article class="card small reveal"><span class="card-icon">AI</span><h3>AI engineering</h3><div class="chipline"><span class="chip">RAG</span><span class="chip">LlamaIndex</span><span class="chip">ChromaDB</span><span class="chip">Embeddings</span><span class="chip">Agent-assisted workflows</span></div></article></div></section>
+<section id="certifications" class="section"><div class="section-head"><div><span class="eyebrow">05 — Credentials</span><h2>Always learning.</h2></div><p>Continuous growth through technical depth and delivery.</p></div><div class="grid">
+<article class="card badge-card reveal"><span class="badge">AWS</span><div><h3>AWS Certified Solutions Architect – Associate</h3><p>Certification · 2025–2028</p></div></article>
+<article class="card badge-card reveal"><span class="badge">DSA</span><div><h3>Data Structures, Algorithms &amp; System Design</h3><p>HeyCoach Institute</p></div></article>
+<article class="card badge-card reveal"><span class="badge">★</span><div><h3>EY Impact Award</h3><p>2026</p></div></article>
+<article class="card badge-card reveal"><span class="badge">★</span><div><h3>Infor Excellence Award</h3><p>2023</p></div></article>
+<article class="card full badge-card reveal" id="education"><span class="badge">B.Tech</span><div><h3>Sri Venkateswara University</h3><p>Electrical and Electronics Engineering · 2018–2022 · Tirupati, India · CGPA 8.12/10</p></div></article>
+</div></section>
+<section id="contact" class="section"><div class="contact reveal"><span class="eyebrow">06 — Contact</span><h2>Let’s connect.</h2><p>Interested in software architecture, backend and cloud engineering, full-stack development or AI-enabled systems? Find me here.</p><div class="actions"><a class="btn primary" href="mailto:bdigala8@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/bdigala27/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/bdigala-27" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="btn secondary" href="tel:+917780308088">Call ↗</a></div></div></section>
+</main><footer class="footer wrap"><span>© <span id="year">2026</span> Balaji Digala · Hyderabad, India</span><a href="#home">Back to top ↑</a></footer>
+<script>
+(()=>{const root=document.documentElement;root.classList.add('interactive');const theme=document.getElementById('theme'),menu=document.getElementById('menu'),links=document.getElementById('navlinks'),progress=document.querySelector('.progress');const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function setTheme(value){root.dataset.theme=value;theme.textContent=value==='dark'?'☀':'☾';theme.setAttribute('aria-label','Switch to '+(value==='dark'?'light':'dark')+' theme');document.querySelector('meta[name=theme-color]').content=value==='dark'?'#0b111e':'#f4f7fb';}
+try{setTheme(localStorage.getItem('bd-theme')==='light'?'light':'dark')}catch{setTheme('dark')}
+theme.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';setTheme(next);try{localStorage.setItem('bd-theme',next)}catch{}});
+function closeMenu(){links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');menu.textContent='☰'}
+menu.addEventListener('click',()=>{if(links.classList.contains('open'))closeMenu();else{links.classList.add('open');menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Close navigation');menu.textContent='×'}});
+links.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){closeMenu();menu.focus()}});window.addEventListener('resize',()=>{if(innerWidth>620)closeMenu()},{passive:true});
+const anchors=[...links.querySelectorAll('a')],sections=anchors.map(a=>document.querySelector(a.hash));let pending=false;function update(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.transform='scaleX('+Math.min(1,Math.max(0,max>0?scrollY/max:0))+')';let current=null;sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<=innerHeight*.32)current=i});if(max>0&&scrollY>=max-4)current=sections.length-1;anchors.forEach((a,i)=>{if(i===current)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});pending=false}window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(update)}},{passive:true});window.addEventListener('resize',update,{passive:true});update();
+if(!reduce&&'IntersectionObserver'in window){const o=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target)}})},{threshold:0.08});document.querySelectorAll('.reveal').forEach(e=>o.observe(e));root.classList.add('js')}
+document.getElementById('year').textContent=new Date().getFullYear()
+})();
+</script>
 </body>
 </html>
