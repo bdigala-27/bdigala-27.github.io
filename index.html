@@ -131,6 +131,8 @@ document.getElementById('year').textContent=new Date().getFullYear()
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const visual = document.querySelector('.hero .visual');
+  const rings = visual.querySelectorAll('.orbit .ring');
   let width, height, gradient, frame, lastTime;
   let position = scrollY;
 
@@ -155,9 +157,23 @@ document.getElementById('year').textContent=new Date().getFullYear()
     // The trailing distance bends the current in the direction of travel.
     const bend = reduced.matches ? 0 : Math.tanh((scrollY - position) / 260);
     const phase = position / 480;
+    // Keep the diagram inside the hero padding. Text and anchors stay in normal flow.
+    const mobile = width <= 680;
+    const travel = Math.tanh(position / (mobile ? 620 : 420));
+    const offset = travel * (mobile ? 18 : 46);
+    visual.style.transform = offset ? 'translateY(' + offset + 'px)' : '';
+    rings.forEach((ring, i) => {
+      ring.style.transform = travel ? 'translateY(' + travel * (i ? 8 : 18) + 'px)' : '';
+    });
+
+    // Offset the existing strands at different rates without adding another canvas.
+    const depth = Math.sin(position / 680) * Math.min(height * .09, mobile ? 38 : 84);
     const lines = width < 680 ? 25 : 42;
+    const scale = ctx.getTransform().a;
+    ctx.save();
     for (let i = 0; i < lines; i++) {
       const t = i / (lines - 1);
+      ctx.setTransform(scale, 0, 0, scale, 0, -scale * depth * (.24 + .76 * t));
       const crest = Math.sin(phase + t * 2.4);
       const trough = Math.cos(phase * .8 - t * 2);
       const mid = height * (.58 + .13 * crest - .13 * bend);
@@ -173,6 +189,7 @@ document.getElementById('year').textContent=new Date().getFullYear()
                         1.1 * width, height * (.04 + .46 * t - .2 * bend));
       ctx.stroke();
     }
+    ctx.restore();
   }
 
   function animate(now) {
